@@ -93,7 +93,7 @@ footer { padding: 22px; text-align: center; color: var(--muted); border-top: 1px
   .home-image { width: 100%; min-width: 0; }
   .home-image img { max-height: 330px; }
   .float-tag { left: 2%; }
-  .section { padding: 55px 6%; }
+  .section { padding: 54px 6%; }
   .about-card { grid-template-columns: 1fr; text-align: center; }
   .about-mark { margin: auto; }
   .qualities { justify-content: center; }
